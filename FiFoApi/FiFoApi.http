@@ -1,0 +1,6 @@
+@FiFoApi_HostAddress = http://localhost:5149
+
+GET {{FiFoApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
